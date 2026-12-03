@@ -25,10 +25,6 @@ class Member:
         self.member_id : int = id
         self.bowrrowd_books = []
 
-    # def bowrrowd_books(self):
-    #      books = []
-    #      return books
-
 
     def __str__(self):
             return f"{self.name}" 
